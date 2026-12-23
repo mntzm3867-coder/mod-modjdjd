@@ -1,6 +1,6 @@
 # ملك
 
-مود ماين كرافت (Fabric) لنسخة 26.4 — بُني عبر ModForge v9.
+مود ماين كرافت (Fabric) لنسخة 1.21.1 — بُني عبر ModForge v9.
 
 ## الميزات (8)
 
@@ -15,19 +15,19 @@
 
 ## معلومات تقنية
 
-- **Mod ID**: `hdshdu`
-- **Package**: `com.example.hdshdu`
-- **Minecraft**: `26.4`
+- **Mod ID**: `hdshdumnb`
+- **Package**: `com.example.hdshdumnb`
+- **Minecraft**: `1.21.1`
 - **Fabric Loader**: `>= 0.20.1`
-- **Fabric API**: `0.169.4+26.4`
-- **Java**: 25 (لتشغيل اللعبة) — أدوات البناء تستخدم JDK 25
+- **Fabric API**: `0.116.19+1.21.1`
+- **Java**: 21 (لتشغيل اللعبة) — أدوات البناء تستخدم JDK 25
 
 ## البناء يدوياً
 
 ```bash
 ./gradlew build
 ```
-الملف الجاهز للتوزيع يكون في `build/libs/hdshdu-1.0.0.jar` (تجاهل ملفات `-sources` و `-dev`).
+الملف الجاهز للتوزيع يكون في `build/libs/hdshdumnb-1.0.0.jar` (تجاهل ملفات `-sources` و `-dev`).
 
 ## التثبيت
 

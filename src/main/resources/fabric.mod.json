@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 1,
-	"id": "hdshdu",
+	"id": "hdshdumnb",
 	"version": "${version}",
 	"name": "ملك",
 	"authors": [
@@ -14,33 +14,33 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.hdshdu.MyBlock",
-			"com.example.hdshdu.MyItem",
-			"com.example.hdshdu.MyTool",
-			"com.example.hdshdu.MyFood",
-			"com.example.hdshdu.TweakEnderPearl",
-			"com.example.hdshdu.EfficiencyHolder",
-			"com.example.hdshdu.MyEnchant",
-			"com.example.hdshdu.MyEnchantTool"
+			"com.example.hdshdumnb.MyBlock",
+			"com.example.hdshdumnb.MyItem",
+			"com.example.hdshdumnb.MyTool",
+			"com.example.hdshdumnb.MyFood",
+			"com.example.hdshdumnb.TweakEnderPearl",
+			"com.example.hdshdumnb.EfficiencyHolder",
+			"com.example.hdshdumnb.MyEnchant",
+			"com.example.hdshdumnb.MyEnchantTool"
 		],
 		"client": [
-			"com.example.hdshdu.client.MyBlockClient",
-			"com.example.hdshdu.client.MyItemClient",
-			"com.example.hdshdu.client.MyToolClient",
-			"com.example.hdshdu.client.MyFoodClient",
-			"com.example.hdshdu.client.TweakEnderPearlClient",
-			"com.example.hdshdu.client.EfficiencyHolderClient",
-			"com.example.hdshdu.client.MyEnchantClient",
-			"com.example.hdshdu.client.MyEnchantToolClient"
+			"com.example.hdshdumnb.client.MyBlockClient",
+			"com.example.hdshdumnb.client.MyItemClient",
+			"com.example.hdshdumnb.client.MyToolClient",
+			"com.example.hdshdumnb.client.MyFoodClient",
+			"com.example.hdshdumnb.client.TweakEnderPearlClient",
+			"com.example.hdshdumnb.client.EfficiencyHolderClient",
+			"com.example.hdshdumnb.client.MyEnchantClient",
+			"com.example.hdshdumnb.client.MyEnchantToolClient"
 		]
 	},
 	"mixins": [
-		"hdshdu.mixins.json"
+		"hdshdumnb.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.4",
-		"java": ">=25",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
 		"fabric-api": "*"
 	}
 }

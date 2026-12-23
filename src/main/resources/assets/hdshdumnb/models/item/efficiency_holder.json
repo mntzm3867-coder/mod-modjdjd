@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hdshdumnb:item/efficiency_holder"
+  }
+}

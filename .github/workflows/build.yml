@@ -53,4 +53,4 @@ jobs:
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release delete "$TAG" --yes --cleanup-tag || true
           fi
-          gh release create "$TAG" $FILES --target "$GITHUB_SHA" --title $'ملك v1.0.0' --notes $'بناء تلقائي للمود ملك (mod id: hdshdu)\n\nضع ملف الـ jar داخل مجلد mods مع تثبيت Fabric Loader و Fabric API.\nPlace the JAR in your mods folder with Fabric Loader and Fabric API installed.'
+          gh release create "$TAG" $FILES --target "$GITHUB_SHA" --title $'ملك v1.0.0' --notes $'بناء تلقائي للمود ملك (mod id: hdshdumnb)\n\nضع ملف الـ jar داخل مجلد mods مع تثبيت Fabric Loader و Fabric API.\nPlace the JAR in your mods folder with Fabric Loader and Fabric API installed.'
