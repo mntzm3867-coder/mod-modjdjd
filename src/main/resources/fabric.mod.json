@@ -1,9 +1,8 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "hdshdu",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "ملك",
 	"authors": [
 		"Me!"
 	],
@@ -11,27 +10,36 @@
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
+	"license": "MIT",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"com.example.hdshdu.MyBlock",
+			"com.example.hdshdu.MyItem",
+			"com.example.hdshdu.MyTool",
+			"com.example.hdshdu.MyFood",
+			"com.example.hdshdu.TweakEnderPearl",
+			"com.example.hdshdu.EfficiencyHolder",
+			"com.example.hdshdu.MyEnchant",
+			"com.example.hdshdu.MyEnchantTool"
 		],
 		"client": [
-			"com.example.client.ExampleModClient"
+			"com.example.hdshdu.client.MyBlockClient",
+			"com.example.hdshdu.client.MyItemClient",
+			"com.example.hdshdu.client.MyToolClient",
+			"com.example.hdshdu.client.MyFoodClient",
+			"com.example.hdshdu.client.TweakEnderPearlClient",
+			"com.example.hdshdu.client.EfficiencyHolderClient",
+			"com.example.hdshdu.client.MyEnchantClient",
+			"com.example.hdshdu.client.MyEnchantToolClient"
 		]
 	},
 	"mixins": [
-		"modid.mixins.json",
-		{
-			"config": "modid.client.mixins.json",
-			"environment": "client"
-		}
+		"hdshdu.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.4.1",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*"
 	}

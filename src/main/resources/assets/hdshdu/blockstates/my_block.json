@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "hdshdu:block/my_block"
+    }
+  }
+}
